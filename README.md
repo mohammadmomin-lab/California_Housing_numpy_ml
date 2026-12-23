@@ -8,7 +8,7 @@ An end-to-end machine learning project predicting California housing prices usin
 │   ├── loss_curve.png
 │   └── pred_vs_actual.png
 ├── src/
-│   ├── model.py           # Day 1 prototype
+│   ├── model.py           # Pure NumPy Linear Regression engine
 │   ├── preprocessing.py   # Pandas data cleaning & feature engineering
 │   └── train.py           # End-to-end training, plotting & sklearn benchmark
 ├── requirements.txt
